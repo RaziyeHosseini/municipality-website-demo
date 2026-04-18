@@ -1,0 +1,1002 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    color: black !important;
+    overflow-x: hidden;
+  }
+
+
+
+/*********************** HIDE PAGE ************************/
+
+.R-hide-page{
+  background: rgb(255, 255, 255);
+  z-index: 1030;
+  width: 100%;
+  height: 100%;
+  animation-name: slide;
+  animation-duration: 2s;
+  animation-timing-function: ease;
+  animation-fill-mode: forwards;
+  animation-fill-mode: forwards;
+}
+
+
+@keyframes slide {
+  0% {
+    transform: translate(0, -100%) scale(1); 
+    opacity: 0.1;
+  }
+  100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+}
+
+.R-img img{
+  width: 567px;
+  height: 657px;
+  background-image: url("vezir.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  min-height: 200px; 
+  position: relative;
+}
+
+.hide-text {
+
+  margin-left: 25px;
+  margin-top: 20px;
+
+  overflow-y: auto;
+  max-height: 640px; 
+  width: 760px;
+}
+
+.hide-text h1{
+  color: #10304a;
+  font-size: 45px;
+  margin-bottom: 20px;
+}
+.hide-text h6{
+  position: relative;
+  display: inline-block;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+}
+
+
+.hide-text h6:after{
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -9px;
+  height: 2px;
+  width: 70%;
+  background-color: rgb(0, 47, 255);
+}
+
+.R-icon-close{
+  margin-left: 670px;
+  margin-top: 6px;
+}
+
+.hide-text p{
+  margin: 25px 20px 30px 0px;
+}
+
+.R-middle-text{
+  font-size: 18px;
+  font-weight: bold;
+}
+.R-hide-bottom{
+  margin-bottom: 50px;
+
+}
+
+.R-hide-bottom .shortcut-button{
+  border: 1px ;
+  height: 130px;
+  width: 115px;
+  margin-left: 15px;
+  background-color: rgb(155, 152, 152);
+  display: flex; 
+  flex-direction: column; 
+  align-items: center;
+  justify-content: center;
+}
+
+.R-hide-bottom .shortcut-button:hover{
+  background-color: rgb(0, 47, 255);
+  color: white;
+}
+
+.R-hide-bottom svg{
+  margin-bottom: 20px;
+}
+
+/****************** YELDA'S CODE******************/
+
+
+/*****************HEADER-BOTTOM BAŞLANGIÇ*****************/
+.header-bottom{
+  position: relative !important;
+  top: 0px !important;
+}
+
+.header-bottom .row{
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.harita-section{
+  background-color: white;
+  padding-bottom: 15px;
+}
+
+/************************* Tutun and the button *************************/
+
+.R-video-background{
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    width: 1366px;
+    height: 700px;
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+.R-tutun{
+  font-size: 30px;
+  font-weight: bold;
+  margin: 0px 549px 0px 567px ;
+  position: relative;
+  z-index: 1;
+}
+.R-tutun::after{
+  content: "";
+  position: absolute;
+  bottom: -3px;
+  left: 0px;
+  width: 100%;
+  height: 1.6px;
+  background-color: black;
+}
+
+.R-slide-wrapper{
+    margin-top: 140px;
+    height: 133px;
+}
+.R-icon-tutun{
+  z-index: 1;
+  width: 20px;
+  margin: 0px 2px 0px 20px;
+}
+
+.R-location{
+  margin: 30px 580px;
+  display: flex;
+  border: 1px solid black;
+  border-radius: 30px;
+  height: 40px;
+  position: relative;
+  overflow: hidden;
+  transition: background-color 1s ease;
+  z-index: 1;
+}
+
+.R-location::before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(23, 255, 0, 0.7);
+  transition: left 1s ease;
+}
+
+.R-location:hover:before{
+  left: 0;
+}
+
+/****************** Bottom Menu ****************/
+
+.R-loc-text{
+  z-index: 2;
+  margin: 0px 0px 0px 15px;
+}
+
+.R-icons{
+
+  width: 20px;
+  margin: 0px 2px 0px 5px;
+}
+.R-hovloc{
+  display: flex;
+  flex-direction: row;
+  margin-top: 8px;
+}
+
+.R-col h4{
+  font-size: 17px;
+}
+
+.R-bottom-menu{
+  width: 200px;
+  display: flex;
+}
+
+.R-bottom-row{
+  display: flex;
+  list-style: none;
+  padding: 0;
+  font-size: 14px;
+
+}
+
+.R-bottom-row li{
+  flex: 1;
+  width: 224px;
+}
+
+
+.R-bottom-menu h4{
+  margin: 0px;
+}
+
+.R-bottom-menu .text{
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.R-menu {
+  position: relative;
+}
+ 
+.R-menu-list {
+  display: none; 
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  padding: 0 0 10px 20px;
+  list-style: none;
+  width: 222px;
+}
+
+.R-heading{
+  position: relative;
+  font-weight: bold;
+  margin: 10px 0px 0px 0px;
+}
+.R-heading::after{
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 80%;
+  height: 2px;
+  background-color: black;
+}
+
+.R-underline{
+  position: relative;
+  padding: 15px 0px 9px 0px;
+}
+
+.R-underline::after{
+  content: "";
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  width: 80%;
+  height: 1px;
+  background-color: black;
+}
+.R-underline:hover{
+  width: 197px;
+
+}
+
+.R-li:hover .R-menu-list{
+  display: block; 
+  z-index: 3;
+}
+
+.R-li{
+  display: flex;
+}
+
+.R-row{
+  height: 73px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 94.5%;
+}
+
+.R-row .R-col{
+  width: 200px;
+  height: 50px;
+  justify-content: center;
+  align-items: center;
+  margin-left: 8px;
+  margin-top: 10px;
+}
+
+.R-menu .R-heading li{
+  margin: 100px;
+}
+.R-arrow{
+  width: 10px;
+  margin: 0px 6px 0px 0px;
+}
+
+.R-green{
+  background-color: rgba(15, 185, 0, 0.9);
+}
+.R-green-list{
+  background-color: rgb(23, 255, 0, 0.8);
+}
+.R-green-list .R-underline:hover{
+  background-color: rgb(7, 112, 3, 0.7);
+}
+
+.R-ddd{
+  background-color: rgba(179, 177, 177, 0.9);
+}
+.R-ddd-list{
+  background-color: rgba(219, 216, 216, 0.8);
+}
+.R-ddd-list .R-underline:hover{
+  background-color: rgba(241, 238, 238, 0.7);
+}
+
+.R-yellow{
+  background-color: rgba(207, 214, 6, 0.9);
+}
+.R-yellow-list{
+  background-color: rgba(247, 255, 2, 0.8);
+}
+.R-yellow-list .R-underline:hover{
+  background-color: rgba(162, 172, 24, 0.7);
+}
+
+.R-blue{
+  background-color: rgba(3, 182, 182, 0.9);
+}
+.R-blue-list{
+  background-color: rgba(3, 255, 255, 0.8);
+}
+.R-blue-list .R-underline:hover{
+  background-color: rgba(3, 182, 182, 0.7);
+}
+
+.R-gray{
+  background-color: rgba(91, 114, 110, 0.9);
+}
+.R-gray-list{
+  background-color: rgba(116, 143, 138, 0.8);
+}
+.R-gray-list .R-underline:hover{
+  background-color: rgba(170, 172, 172, 0.7);
+}
+
+.R-red{
+  background-color: rgba(202, 1, 1, 0.9);
+}
+.R-red-list{
+  background-color: rgba(255, 4, 4, 0.8);
+}
+.R-red-list .R-underline:hover{
+  background-color: rgba(255, 0, 0, 0.7)
+}
+
+/*****************ONCU SEHIR SAMSUN*********************/
+
+.R-oncu-section{
+  background-color: white;
+}
+
+.R-section-header{
+  padding-top: 20px;
+  padding-bottom: 20px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.R-section-header img{
+  width: 430px;
+}
+
+/****************** BASKAN ************/
+
+.R-baskan{
+  height: 700px;
+}
+.R-baskan .row{
+  margin-top: 10px;
+}
+
+.R-baskan .owl-nav{
+  height: 2px;
+}
+.R-baskan .owl-nav .owl-next img{
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  top: 237px;
+  left: 750px;
+}
+
+.R-baskan .owl-nav .owl-prev img{
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  top: 250px;
+  left: 0px;
+  display: inline-flex;
+  opacity: 1;
+  transform: rotate(180deg);
+}
+
+.R-baskan .owl-nav .owl-prev, .owl-nav .owl-next {
+  outline: none;
+  opacity: 0.6;
+  transition: all .5s ease;
+  
+}
+
+.R-baskan .owl-dots{
+  text-align: left;
+  background-color: rgb(255, 217, 0);
+  height: 60px;
+  margin-top: 2px;
+  display: flex;
+  flex-wrap: wrap;
+  counter-reset: dots;
+}
+
+.R-baskan .owl-dot:before{
+  counter-increment: dots;
+  content: counter(dots);
+  width: 70px;
+  height: 50px;
+  border: 0px solid black;
+  background-color: yellow;
+  text-align: center;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.R-baskan .owl-dot.active:before{
+  width: 70px;
+  height: 50px;
+  background-color: rgb(192, 173, 3);
+}
+
+.R-baskan .owl-dots .owl-dot{
+  background: rgba(0,0,0,0.1);
+  flex-grow: 1;
+  max-width: 100%;
+  height: 100%;
+  margin-left: 1px;
+  margin-right: 1px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.R-baskan .owl-dots .owl-dot:hover:before {
+  background-color: rgb(192, 173, 3);
+  width: 80px;
+  height: 60px;
+}
+
+.R-baskan .owl-carousel button .owl-dot{
+  border: solid
+}
+
+.R-baskan img{
+  height: 560px;
+}
+
+
+.R-image-text{
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background-color: rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 40px;
+  color: #fff;
+}
+
+.R-image-text .title {
+  padding-right: 150px;
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1.2;
+  overflow: hidden;
+  max-height: 87px;
+}
+
+.R-box-heading{
+  font-size: 23px;
+  font-weight: 600;
+  color: blue;
+  position: relative;
+}
+.R-box-heading::after{
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  left: 0px;
+  width: 30%;
+  height: 1.6px;
+  background-color: rgb(7, 57, 163);
+}
+
+.R-list ul{
+  list-style: none;
+  padding-left: 0px;
+  margin-top: 35px;
+}
+.R-list li{
+  border-left: 2px solid black;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.R-list li::after{
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  left: 0px;
+  width: 98%;
+  height: 1px;
+  background-color: rgb(7, 57, 163, 0.7);
+}
+.R-list li:hover{
+  background-color: rgb(1, 255, 242, 0.3);
+  border-left-width: 4px;
+}
+
+.R-list span ,
+.R-list .date{
+  margin-left: 15px;
+  color: rgb(1, 83, 12);
+}
+
+.R-list span{
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.R-list .date{
+  font-size: 12px;
+  color: #969595;
+}
+
+.R-list .tum{
+  margin-left: 380px;
+  position: relative;
+  font-weight: 600;
+  margin-top: 20px;
+  margin-right: 20px;
+  padding-top: 10px ;
+  
+}
+
+.R-list .tum:after{
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0px;
+  width: 99%;
+  height: 2px;
+  background-color: rgb(7, 57, 163, 0.7);
+}
+
+.R-list .tum:hover{
+  background-color:  rgb(1, 255, 242, 0.3);
+}
+
+/*****************PHOTOS BAR************************/
+.R-photo{
+  background-color: green;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+.R-photo-bar{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.R-photo-bar img{
+  margin-left:40px;
+  margin-right: 40px;
+}
+
+
+
+/*************SAMSUN GELECEGIN SEHRI*******************/
+.section{
+  display: block;
+}
+
+.R-jadid{
+  height: 640px;
+  background-color: white;
+  padding-top: 80px;
+}
+
+.R-section-mayor:after{
+  bottom: -30px;
+  background-image: url("arrow-up.png");
+}
+
+
+.R-section-mayor{
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  background-image: url("section-sbb-cover.jpg");
+  height: 490px;
+  position: relative;
+  z-index: 1;
+  top: -25px;
+  text-align: center;
+}
+
+.R-section-mayor::before,
+.R-section-mayor::after{
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 104px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size:cover ;
+}
+
+.R-section-mayor::before{
+  top: -30px;
+  background-image: url("arrow-down.png");
+  z-index: -1;
+}
+
+
+.R-gelecek-section .container{
+  height: calc(100% - 103px);
+  display: flex;
+  align-items: center;
+  width: 1250px;
+  max-width: 100%;
+  padding-right: 10px;
+  padding-left: 10px;
+}
+
+.R-gelecek-header{
+  position: relative;
+  top: -60px;
+}
+.R-baskan-foto{
+  position: absolute;
+  bottom: 0;
+  vertical-align: middle;
+  margin-left: 700px;
+  margin-top: 100px;
+}
+
+.R-baskan-foto img{
+  width: 610px;
+}
+
+.R-gelecek-text{
+  width: 743px;
+  margin-top: 100px;
+  margin-left: 50px;
+}
+
+.R-gelecek-text .title{
+  font-size: 100px;
+}
+
+.R-gelecek-text .text{
+  color: #0026ff;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.R-gelecek-text .rank{
+  font-size: 36px;
+  letter-spacing: 6.7px;
+  font-weight: 200;
+}
+
+/**************************YELDA***********************/
+
+.Y-footer ul li a{
+  text-decoration: none;
+}
+
+.header-item .Y-acilir-menu .Y-link-box a{
+  color: black;
+  background-color: white;
+  margin: 15px 0px;
+  height: 84px;
+  box-shadow: 0px 0px 30px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.header-item .Y-acilir-menu .Y-link-box a:hover{
+  transform: scale(1.1);
+  color: #10304a;
+}
+/***************************OMUR*********************/
+
+
+/*Hızlı menü*/
+.O-hizli-menu{
+  background-color: white;
+  padding-bottom: 40px;
+}
+
+.oshortcut-buttons.list .oshortcut-button { 
+  margin-bottom: 10px;
+   padding-left: 5px; 
+   padding-right: 5px; 
+}
+
+.oshortcut-buttons ul { 
+  margin-left: -5px;
+   margin-right: -5px;
+   list-style: none; 
+}
+
+.oshortcut-button a {
+  height: 160px;
+  background: rgba(23, 255, 0, 0.4);
+  display: block;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex-direction: column; 
+  color: #1b4b62; 
+   transition: .3s;
+  border-radius: 10px;
+  text-decoration: none;     
+}
+
+
+.oshortcut-button a:hover { 
+  background: #17ff00;
+  color: #fff; 
+}
+.oshortcut-button .icon { 
+  font-size: 24px; 
+  margin-bottom: 10px;
+}
+
+.oshortcut-button .text {
+   font-size: 14px; 
+  line-height: 1.3;
+   font-weight: 500; 
+  }
+
+.O-baskanimiz-text{
+  z-index: 20;
+  left: 250px;
+}
+
+    
+/*tesis v.s */
+.obb-tab__nav { 
+  background-image: url('img/anakent.jpg');
+  background-repeat: no-repeat; 
+  background-position: center left; 
+  background-size: cover;
+  width: 100%;
+  height: 600px; }
+@media (min-width: 1824px) { .obb-tab__nav { height: 582px; } }
+
+@media (max-width: 767px) { .obb-tab__nav { height: auto; } }
+
+.obb-tab__nav ul { 
+  background: rgba(58, 105, 26, 0.9); 
+  height: 100%; 
+  position: relative; 
+  z-index: 1; 
+  list-style: none;
+} 
+@media (max-width: 767px) { .obb-tab__nav ul { display: flex; flex-wrap: wrap; } }
+.obb-tab__nav ul:before { content: ""; 
+position: absolute; top: 0; right: 0; bottom: 0; left: 100px; 
+z-index: -1; 
+background: linear-gradient(to left, rgba(19, 45, 57, 0.8), transparent); }
+@media (max-width: 767px) { .obb-tab__nav ul li { max-width: 25%; flex: 0 0 25%; } }
+.obb-tab__nav ul li a {
+   
+  display: flex;  
+  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  text-align: right;
+  height: 100px; 
+  border-bottom: 1px solid #143a4b;
+  padding-left: 20px; 
+  padding-right: 20px;
+  color: #fff;
+  position: relative;
+  z-index: 1;
+  text-decoration: none;
+   }
+@media (max-width: 767px) { .obb-tab__nav ul li a { text-align: center; align-items: center; padding-left: 5px; padding-right: 5px; border-bottom: none; border-right: 1px solid #143a4b; } }
+.obb-tab__nav ul li a:before {
+  content: ""; 
+  position: absolute; 
+  top: -1px; right: 0; bottom: -1px; left: 0; 
+  background: linear-gradient(to left, #c4a0ad, transparent); 
+  z-index: -1; 
+  opacity: 0; 
+  visibility: hidden;
+  -webkit-transition: .3s; 
+  transition: .3s; }
+.obb-tab__nav ul li a .icon { 
+  font-size: 18px; 
+  margin-bottom: 5px; }
+.obb-tab__nav ul li a .title { 
+  font-size: 16px; 
+  font-weight: 800; 
+  line-height: 1.4;
+}
+@media (max-width: 767px) { .obb-tab__nav ul li a .title { font-size: 14px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; overflow: hidden; width: 100%; } }
+.obb-tab__nav ul li a .text { font-size: 13px; }
+/*alt caruosel*/
+
+.obb-col .carousel-item img{
+  height: 600px;
+}
+
+/*büyük buttonlar*/
+
+@media (min-width: 1824px) { .obb-buttons.large .obb-cover { height: 191px; }
+}
+.row ul {
+  list-style: none;
+}
+.obb-buttons.large .obb-body .text { 
+  font-size: 20px;
+  
+}
+.obb-button.style-1 .obb-cover {
+  height: 200px;
+   }
+.obb-button.style-1 .obb-cover img { 
+  object-position: center -30px; 
+  }
+
+@media (max-width: 479px) { .obb-button.style-1 .obb-cover img {  object-position: center center; } }
+.obb-button.style-1 .obb-body {
+  padding: 30px 25px; 
+  align-items: flex-start; 
+  justify-content: flex-end; 
+  text-align: left; }
+  
+.obb-button.style-1 .obb-body .text { font-size: 36px;
+   font-weight: 200; 
+   line-height: 1.1; 
+  }
+  .obb-button.style-1 .obb-body .text span { 
+      font-weight: 800; 
+  }
+@media (max-width: 479px) { .obb-button:not(.style-1) {  flex: 0 0 50%; max-width: 50%; } }
+.obb-button:nth-child(2) .obb-body { background: rgba(255, 190, 38, 0.9); }
+
+.obb-button:nth-child(3) .obb-body { background: rgba(71, 165, 255, 0.9); }
+
+.obb-button:nth-child(4) .obb-body { background: rgba(93, 164, 156, 0.9); }
+
+.obb-button:nth-child(5) .obb-body { background: rgba(255, 103, 43, 0.9); }
+
+.obb-button:nth-child(6) .obb-body { background: rgba(68, 74, 198, 0.9); }
+
+.obb-button:nth-child(7) .obb-body { background: rgba(255, 89, 160, 0.75);}
+
+.obb-button a { 
+  display: block; 
+  position: relative; }
+.obb-button a:hover .obb-cover img { transform: scale3d(1.2, 1.2, 1.2); }
+.obb-cover { height: 150px;
+  overflow: hidden;
+}
+.obb-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.5s cubic-bezier(0, 0, 0.2, 1);
+  }
+.obb-body {
+  position: absolute;
+  left: 0; right: 0; top: 0; bottom: 0; 
+  background: rgba(93, 175, 73, 0.9); 
+  display: flex; 
+  flex-wrap: wrap; 
+  flex-direction: column;
+  align-items: center; 
+  justify-content: center;
+   text-align: center; 
+   color: #fff; 
+  }
+.obb-body .icon { font-size: 42px; margin-bottom: 10px; }
+.obb-body .text { font-weight: 300; line-height: 1.4; font-size: 16px; }
+.obb-body .text span { font-weight: 700; }
+
+
+
+
+
+/* owl carousel  ok simgeleri için*/
+.owl-nav .owl-next{
+  background-color: 0 0 ;
+  position: absolute;
+  top: 0;
+  right:0;
+  color: #fff !important;
+  font-size: 200px !important;
+  z-index: 1;
+}
+.owl-nav .owl-prev{
+  background-color: 0 0 ;
+  position: absolute;
+  top: 0;
+  left: 0;
+  color: #fff !important;
+  font-size: 200px !important;
+  z-index: 1;
+}
+
+.O-projeler .owl-carousel .owl-item {
+  margin: 0px 5px;
+}
+
+.my-slide{
+  z-index: 2;
+}
+.my-slide a{
+  margin-left: 215px;
+}
+
+.O-projeler .projeler{
+  height: 344px;
+}
+
+
+.O-projeler{
+  background-color: white;
+  padding-top: 20px;
+  padding-bottom: 30px;
+}
+
+.O-sliders{
+  background-color: white;
+  padding-top: 30px;
+  padding-bottom: 60px;
+
+}
+

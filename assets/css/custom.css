@@ -1,0 +1,37 @@
+.footer-social-icons {
+    gap: 15px;
+}
+
+.footer-social-icons li a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    background-color: #17FF00;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.footer-social-icons li a:hover {
+    background-color: #00FFFF;
+}
+
+.footer-social-icons li a i {
+    color: #fff;
+    font-size: 24px;
+}
+
+.footer-featured img {
+    object-fit: contain;
+}
+
+.footer-featured .featured-top img {
+    width: 130px;
+    height: 130px;
+}
+
+.footer-featured .featured-bottom img {
+    width: 100px;
+    height: 100px;
+}
